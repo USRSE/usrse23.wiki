@@ -1,3 +1,5 @@
+# Notebooks submissions / EasyChair guide
+
 You will need the following to submit your notebook in [EasyChair](https://easychair.org/conferences/?conf=usrsecon2023):
 
 * Title
