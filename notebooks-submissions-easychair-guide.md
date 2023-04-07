@@ -1,5 +1,9 @@
 # Notebooks submissions / EasyChair guide
 
+## In a hurry?
+
+The EasyChair submission process is similar for all submission types, but there are some **required fields** that are specific for notebooks. If you're already familiar with EasyChair, you can skip ahead to [Section 3.4](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-easychair-guide#34-other-information-and-files-section) where these notebook-specific fields are described.
+
 ## Step-by-step guide
 
 ### 1. Log in or register into EasyChair
@@ -54,5 +58,5 @@ Once all the required information has been filled in, the submission is ready. C
 
 ## Troubleshooting and FAQ
 
-If you experience any issues during the submission process, or have any questions, refer to the [Troubleshooting and FAQ](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faq) page.
+If you experience any issues during the submission process, or have any questions, refer to the [Troubleshooting and FAQs](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faqs) page.
 
