@@ -15,7 +15,17 @@ You will need the following to submit your notebook in [EasyChair](https://easyc
 
 ### 1. Log in or register into EasyChair
 
-Follow the EasyChair link for USRSE23 and create an account, if you don't have one already.
+Follow the EasyChair link for USRSE23 at <https://easychair.org/my/conference?conf=usrsecon2023>. If you don't have an EasyChair account already, you'll be prompted to create one.
 
-![image](https://user-images.githubusercontent.com/48035537/230628508-f054024c-5cab-4a5a-aac0-bc93017cbca8.png)
+![image](https://user-images.githubusercontent.com/48035537/230630089-b293b2e4-dfba-4c66-8db0-3bba900e1343.png)
+
+### 2. Create a new submission
+
+![image](https://user-images.githubusercontent.com/48035537/230630490-55073d8b-e36d-412b-8b93-22cbc891a477.png)
+
+On the "Select a Track" menu, choose "Notebooks (abstracts with GitHub URL)"
+
+![image](https://user-images.githubusercontent.com/48035537/230630830-4b95f822-9f32-494d-9f49-de725c2eec8a.png)
+
+
 
