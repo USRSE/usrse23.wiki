@@ -2,6 +2,11 @@
 
 This is a landing page collecting all available resources for submitting a notebook at USRSE23.
 
+## Contacts
+
+- [`usrsecon2023@easychair.org`](mailto:usrsecon2023@easychair.org)
+- `#communitycall-scholarly-notebooks-march-2023` in the USRSE Slack workspace
+
 ## Repository templates
 
 - [Jupyter](https://github.com/USRSE/jupyter-notebook-templates)
