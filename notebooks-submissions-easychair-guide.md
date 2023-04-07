@@ -41,3 +41,29 @@ Add the title and abstract for your submission. Both fields are mandatory. The a
 
 ![image](https://user-images.githubusercontent.com/48035537/230631907-a7a0275b-5d85-4977-af25-4c764aafc93b.png)
 
+#### 3.3. Keywords section
+
+Provide at least three keywords as specified in the form.
+
+![image](https://user-images.githubusercontent.com/48035537/230632170-d76f2b6f-e081-4092-bc58-63803c067ec8.png)
+
+#### 3.4. Other Information and Files section
+
+:warning: **IMPORTANT** This section contains **required fields** that are specific for notebooks submissions. :warning: 
+
+![image](https://user-images.githubusercontent.com/48035537/230632370-6dc9e2f2-597f-4391-9152-5d10ebfc82c8.png)
+
+- [ ] **Notebooks submissions category**: One of the three submission categories described [here](https://us-rse.org/usrse23/participate/notebooks/)
+- [ ] **Repository URL**: URL to a public online Git repository containing the submission material. **IMPORTANT** Make sure that the repository fulfills all the submission criteria using the [repository checklist](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-repository-checklist)
+- [ ] **Git ref**
+- [x] ~**Papers/Abstracts**~: This field is an EasyChair default that cannot be removed. **It should be ignored for notebooks submissions**
+- [ ] **Citation file**: Use this field to upload a ZIP archive containing the `CITATION.cff` file. See <https://citation-file-format.github.io> for more information and a tool to create a `CITATION.cff` file online
+
+### 4. Submit
+
+Once all the required information has been filled in, the submission is ready. Click "Submit" to finalize the process.
+
+### 5. Troubleshooting and FAQ
+
+If you experience any issues during the submission process, or have any questions, refer to the [Troubleshooting and FAQ](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faq) page.
+
