@@ -1,16 +1,5 @@
 # Notebooks submissions / EasyChair guide
 
-You will need the following to submit your notebook in [EasyChair](https://easychair.org/conferences/?conf=usrsecon2023):
-
-* Title
-* Abstract
-  * maximum 250 words
-* Repository URL
-  * a link to your *public* repository on GitHub
-  * URL for the online Git repository containing the submission material. Make sure that the repository fulfills all the submission criteria as described in the [Repository submission checklist](https://github.com/USRSE/usrse23/wiki/Repository-Submission-Checklist)
-
----
-
 ## Step-by-step guide
 
 ### 1. Log in or register into EasyChair
@@ -63,7 +52,7 @@ Provide at least three keywords as specified in the form.
 
 Once all the required information has been filled in, the submission is ready. Click "Submit" to finalize the process.
 
-### 5. Troubleshooting and FAQ
+## Troubleshooting and FAQ
 
 If you experience any issues during the submission process, or have any questions, refer to the [Troubleshooting and FAQ](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faq) page.
 
