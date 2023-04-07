@@ -2,6 +2,11 @@
 
 This is a landing page collecting all available resources for submitting a notebook at USRSE23.
 
+## Repository templates
+
+- [Jupyter](https://github.com/USRSE/jupyter-notebook-templates)
+- [R](https://github.com/USRSE/R-notebook-templates)
+
 ## On the USRSE23 website
 
 - [EasyChair submission link](https://easychair.org/conferences/?conf=usrsecon2023)
