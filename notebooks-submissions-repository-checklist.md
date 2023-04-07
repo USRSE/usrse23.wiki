@@ -18,5 +18,5 @@ The repository should contain the following files:
   - [`requirements.txt`](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#python-environment-with-a-requirements-txt) (Python/pip)
   - [`install.R` and optionally `runtime.txt`](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#specifying-an-r-environment-with-a-runtime-txt-file) (R/MRAN)
   - [`DESCRIPTION` and optionally `runtime.txt`](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#specifying-an-r-environment-by-having-a-description-file) (R/MRAN)
-- [ ] **Optional: Additional environment file** to set up your own local library
-  - [`setup.py`](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#python-package-with-setup-py) (Python)
+- [ ] **Optional: Additional packaging file** to set up your own local library
+  - `pyproject.toml` / [`setup.py`](https://mybinder.readthedocs.io/en/latest/examples/sample_repos.html#python-package-with-setup-py) (Python)
