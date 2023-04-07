@@ -2,11 +2,11 @@
 
 :warning: This content is a work in progress and is subject to change :warning:
 
-## Repository access
+## Access/Permissions
 
 - [ ] The repository is public
 
-## Files
+## Contents
 
 The repository should contain the following files:
 
