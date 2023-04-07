@@ -1,6 +1,12 @@
 # Notebooks Submissions / Repository Checklist
 
-## :warning: This content is a work in progress! :warning: 
+:warning: This content is a work in progress and is subject to change :warning:
+
+## Repository access
+
+- [ ] The repository is public
+
+## Files
 
 The repository should contain the following files:
 
