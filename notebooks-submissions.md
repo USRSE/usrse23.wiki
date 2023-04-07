@@ -1,3 +1,16 @@
 # Notebooks Submissions
 
 This is a landing page collecting all available resources for submitting a notebook at USRSE23.
+
+## On the USRSE23 website
+
+- [EasyChair submission link](https://easychair.org/conferences/?conf=usrsecon2023)
+- https://us-rse.org/usrse23/participate/notebooks/
+
+## On this wiki
+
+See also the "Notebooks Submissions" sidebar
+
+- [EasyChair guide](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-easychair-guide)
+- [Repository checklist](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-repository-checklist)
+- [Troubleshooting & FAQs](https://github.com/USRSE/usrse23/wiki/notebooks-submissions-troubleshooting-faqs)
