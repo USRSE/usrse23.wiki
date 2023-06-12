@@ -1,4 +1,4 @@
-# Notebooks Submissions Reviewer Guide
+# Notebooks Reviews Guide
 
 ## Runtime environment
 
