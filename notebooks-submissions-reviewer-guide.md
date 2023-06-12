@@ -6,7 +6,7 @@
 
 ### Installing Quarto on Binder
 
-- Open a Terminal tab, then run the following Bash commands:
+Open a Terminal tab, then run the following Bash commands:
 
 ```sh
 cd /tmp
@@ -19,3 +19,5 @@ ln -s "quarto-${QUARTO_RELEASE}/bin/quarto" "${BIN_DIR}/quarto"
 which -a quarto
 quarto check
 ```
+
+*Source: adapted from https://quarto.org/docs/download/tarball.html?version=1.3.361&idPrefix=download*
