@@ -9,7 +9,7 @@
 Open a Terminal tab, then run the following Bash commands:
 
 ```sh
-cd /tmp
+pushd "$(mktemp -d)"
 QUARTO_RELEASE="1.3.361"
 INSTALL_DIR="$HOME/opt/quarto"
 BIN_DIR="$HOME/.local/bin"
@@ -19,6 +19,7 @@ tar -C "$INSTALL_DIR" -xvzf "quarto-${QUARTO_RELEASE}-linux-amd64.tar.gz"
 ln -s "${INSTALL_DIR}/quarto-${QUARTO_RELEASE}/bin/quarto" "${BIN_DIR}/quarto"
 which -a quarto
 quarto check
+popd
 ```
 
 *Source: adapted from https://quarto.org/docs/download/tarball.html?version=1.3.361&idPrefix=download*
